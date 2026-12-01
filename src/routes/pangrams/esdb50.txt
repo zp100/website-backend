@@ -12983,9 +12983,6 @@ czar
 czarina
 czarinas
 czars
-d'Arezzo's
-d'Estaing's
-dB
 dab
 dabbed
 dabbing
@@ -16954,8 +16951,6 @@ dyspepsia
 dyspeptic
 dyspeptics
 dz
-eBay
-eMusic
 ea
 each
 eager
@@ -19499,7 +19494,6 @@ eyeteeth
 eyetooth
 eyewitness
 eyewitnesses
-fMRI
 fa
 fable
 fabled
@@ -26477,11 +26471,6 @@ hysteric
 hysterical
 hysterically
 hysterics
-iOS
-iPad
-iPhone
-iPod
-iTunes
 iamb
 iambic
 iambics
@@ -29637,8 +29626,6 @@ juxtaposes
 juxtaposing
 juxtaposition
 juxtapositions
-kHz
-kW
 kaboom
 kahuna
 kahunas
@@ -37772,7 +37759,6 @@ oyster
 oysters
 oz
 ozone
-pH
 pa
 pace
 paced

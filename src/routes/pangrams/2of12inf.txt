@@ -2509,7 +2509,7 @@ animations
 animator
 animators
 anime
-animes%
+animes
 animism
 animisms
 animist
@@ -5164,7 +5164,7 @@ baptizing
 bar
 barb
 barbacoa
-barbacoas%
+barbacoas
 barbarian
 barbarianism
 barbarianisms
@@ -7049,7 +7049,7 @@ blindsided
 blindsides
 blindsiding
 bling
-blings%
+blings
 blini
 blinis
 blink
@@ -10195,7 +10195,7 @@ cardiologist
 cardiologists
 cardiology
 cardiopulmonary
-cardios%
+cardios
 cardiovascular
 cards
 cardsharp
@@ -10459,7 +10459,7 @@ caseworkers
 caseworks
 cash
 cashback
-cashbacks%
+cashbacks
 cashbook
 cashbooks
 cashed
@@ -15654,7 +15654,7 @@ cosmopolitans
 cosmos
 cosmoses
 cosplay
-cosplays%
+cosplays
 cosponsor
 cosponsored
 cosponsoring
@@ -16634,7 +16634,7 @@ crowded
 crowdfund
 crowdfunded
 crowdfunding
-crowdfundings%
+crowdfundings
 crowdfunds
 crowding
 crowds
@@ -17202,7 +17202,7 @@ cybernetics
 cyberpunk
 cyberpunks
 cybersex
-cybersexes%
+cybersexes
 cyberspace
 cyberspaces
 cyborg
@@ -22644,7 +22644,7 @@ economy
 ecosystem
 ecosystems
 ecotourism
-ecotourisms%
+ecotourisms
 ecru
 ecrus
 ecstasies
@@ -22970,7 +22970,7 @@ elder
 elderberries
 elderberry
 eldercare
-eldercares%
+eldercares
 elderly
 elders
 eldest
@@ -23045,7 +23045,7 @@ electron
 electronic
 electronica
 electronically
-electronicas%
+electronicas
 electronics
 electrons
 electroplate
@@ -28538,7 +28538,7 @@ fracases
 frack
 fracked
 fracking
-frackings%
+frackings
 fracks
 fractal
 fractals
@@ -30036,7 +30036,7 @@ geodesies
 geodesy
 geodetic
 geoengineering
-geoengineerings%
+geoengineerings
 geographer
 geographers
 geographic
@@ -32796,7 +32796,7 @@ hazinesses
 hazing
 hazings
 hazmat
-hazmats%
+hazmats
 hazy
 he
 head
@@ -34326,9 +34326,9 @@ hotspots
 hotter
 hottest
 houmous
-houmouses%
+houmouses
 houmus
-houmuses%
+houmuses
 hound
 hounded
 hounding
@@ -42702,7 +42702,7 @@ maltreats
 malts
 malty
 malware
-malwares%
+malwares
 mama
 mamas
 mamba
@@ -42790,7 +42790,7 @@ manfully
 manga
 manganese
 manganeses
-mangas%
+mangas
 mange
 manger
 mangers
@@ -46656,7 +46656,7 @@ nannies
 nanny
 nanosecond
 nanoseconds
-nanotechnologies%
+nanotechnologies
 nanotechnology
 nap
 napalm
@@ -48801,7 +48801,7 @@ offshoot
 offshoots
 offshore
 offshoring
-offshorings%
+offshorings
 offside
 offspring
 offsprings
@@ -50896,7 +50896,7 @@ paradoxically
 paraffin
 paraffins
 paragliding
-paraglidings%
+paraglidings
 paragon
 paragons
 paragraph
@@ -50975,7 +50975,7 @@ paraquat
 paraquats
 paras
 parasailing
-parasailings%
+parasailings
 parasite
 parasites
 parasitic
@@ -51068,7 +51068,7 @@ parked
 parking
 parkings
 parkour
-parkours%
+parkours
 parks
 parkway
 parkways
@@ -52640,7 +52640,7 @@ philtre
 philtres
 phis
 phishing
-phishings%
+phishings
 phlebitides
 phlebitis
 phlegm
@@ -53457,7 +53457,7 @@ plasticizes
 plasticizing
 plastics
 plastique
-plastiques%
+plastiques
 plat
 plate
 plateau
@@ -54016,7 +54016,7 @@ poltergeist
 poltergeists
 poltroon
 poltroons
-polyamories%
+polyamories
 polyamory
 polyandries
 polyandrous
@@ -62824,7 +62824,7 @@ satanisms
 satanist
 satanists
 satay
-satays%
+satays
 satchel
 satchels
 sate
@@ -64636,7 +64636,7 @@ sextets
 sextette
 sextettes
 sexting
-sextings%
+sextings
 sexton
 sextons
 sextuplet
@@ -64809,7 +64809,7 @@ shareware
 sharewares
 sharia
 shariah
-shariahs%
+shariahs
 sharias
 sharing
 shark
@@ -68575,7 +68575,7 @@ spyglass
 spyglasses
 spying
 spyware
-spywares%
+spywares
 squab
 squabble
 squabbled
@@ -68728,7 +68728,7 @@ squishiest
 squishing
 squishy
 sriracha
-srirachas%
+srirachas
 ssh
 stab
 stabbed
@@ -72370,7 +72370,7 @@ technologies
 technologist
 technologists
 technology
-technos%
+technos
 techs
 tectonic
 tectonics
@@ -75328,7 +75328,7 @@ truthfully
 truthfulness
 truthfulnesses
 truthiness
-truthinesses%
+truthinesses
 truths
 try
 trying
