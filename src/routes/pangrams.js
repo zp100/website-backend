@@ -11,7 +11,7 @@ fs.readFile(word_list_path, 'utf8', (err, data) => {
         throw new Error(err)
     }
 
-    word_list = data.split('\n')
+    word_list = data.trim().split('\n')
 
     console.log('/pangrams: Word list setup complete.')
 })
