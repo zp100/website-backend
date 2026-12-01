@@ -2,7 +2,9 @@
 #   Go to https://wordlist.aspell.net/12dicts/.
 #   Download the zipped folder and extract it.
 #   Open the "American" folder and open "2of12inf.txt", select all, and copy-paste into file.
-#   Delete all end-of-line symbols.
+#   Delete all words that contain non-lowercase-letters.
+#   Delete all single-letter words.
+#   Delete all end-of-line special symbols.
 # To generate 3of6game.txt:
 #   Same except from the "International" folder.
 # To generate esdb60.txt:
@@ -10,8 +12,8 @@
 #   Uncheck "Roman Numerals".
 #   Click "Download as Word List".
 #   Scroll down to the start of lowercase words, select to the end of the page, and copy-paste into file.
-#   Delete all words that contain an apostrophe.
-#   Delete the 26 single-letter words.
+#   Delete all words that contain non-lowercase-letters.
+#   Delete all single-letter words.
 # To generate esdb50.txt:
 #   Same except change "?max_size=60" to "?max_size=50" in the word list page's URL.
 # To generate esdb40.txt:
