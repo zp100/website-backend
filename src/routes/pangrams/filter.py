@@ -23,15 +23,14 @@
 
 folder = 'src/routes/pangrams/'
 
-def get(file_name, max_len=999):
+def get(file_name):
     with open(f"{folder}/{file_name}") as file:
-        return { word.strip() for word in file.readlines() if len(word.strip()) <= max_len }
+        return { word.strip() for word in file.readlines() }
 
-small_words = get('esdb50.txt', max_len=5)
 common_words = get('esdb40.txt')
 dictionary_words = get('2of12inf.txt')
 
-all_words = small_words.union(common_words).intersection(dictionary_words)
+all_words = common_words.intersection(dictionary_words)
 all_words.remove('dost')
 all_words.remove('doth')
 all_words.remove('hast')
